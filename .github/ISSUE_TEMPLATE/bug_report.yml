@@ -1,0 +1,37 @@
+name: 不具合報告
+description: 動作がおかしい、エラーが出る
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 現象
+      description: 何が起きたか
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待する動作
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 環境
+      description: OS / ブラウザ / アプリのバージョンなど
+  - type: textarea
+    id: extra
+    attributes:
+      label: 補足
+      description: スクリーンショット、ログなど。秘密情報（キー・トークン・個人情報）は伏せてください
