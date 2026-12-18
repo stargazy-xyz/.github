@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 脆弱性の報告
+    url: https://github.com/stargazy-xyz/.github/blob/main/SECURITY.md
+    about: 公開 Issue には書かず、SECURITY.md の手順で非公開に報告してください
+  - name: 仕事の相談・お問い合わせ
+    url: https://stargazy.xyz/contact
+    about: 受託開発・コンサルティングなどのご相談はこちら
